@@ -5,6 +5,8 @@ import com.tyaga.registry.ModBlockEntities;
 import com.tyaga.registry.ModItems;
 import net.minecraft.core.BlockPos;
 import net.minecraft.nbt.CompoundTag;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.Level;
@@ -44,8 +46,7 @@ public class CrucibleFurnaceBlockEntity extends BlockEntity {
     }
 
     public static void serverTick(Level level, BlockPos pos, BlockState state, CrucibleFurnaceBlockEntity be) {
-        boolean wasLit = be.burnTime > 0;
-        float draft = be.calculateDraft(level, pos);
+                float draft = be.calculateDraft(level, pos);
 
         if (be.burnTime > 0) {
             be.burnTime--;
@@ -69,17 +70,20 @@ public class CrucibleFurnaceBlockEntity extends BlockEntity {
         if (be.solidTin > 0 && be.temperature >= MELT_TIN) {
             be.solidTin--;
             be.moltenTin += 100;
+            level.playSound(null, pos.above(), SoundEvents.LAVA_POP, SoundSource.BLOCKS, 0.7f, 1.2f);
         }
 
         if (be.solidCopper > 0 && be.temperature >= MELT_COPPER) {
             be.solidCopper--;
             be.moltenCopper += 100;
+            level.playSound(null, pos.above(), SoundEvents.LAVA_POP, SoundSource.BLOCKS, 0.8f, 0.9f);
         }
 
         if (be.temperature >= MELT_BRONZE && be.moltenCopper >= 300 && be.moltenTin >= 100) {
             be.moltenCopper -= 300;
             be.moltenTin -= 100;
             be.moltenBronze += 400;
+            level.playSound(null, pos.above(), SoundEvents.LAVA_EXTINGUISH, SoundSource.BLOCKS, 0.8f, 0.8f);
         }
 
         if (be.temperature > MAX_SAFE_TEMP && (be.moltenCopper + be.moltenTin + be.moltenBronze) >= 100) {
@@ -90,13 +94,14 @@ public class CrucibleFurnaceBlockEntity extends BlockEntity {
                 else if (be.moltenCopper >= 100) be.moltenCopper -= 100;
                 else if (be.moltenTin >= 100) be.moltenTin -= 100;
                 be.slagCount++;
+                level.playSound(null, pos.above(), SoundEvents.FIRE_EXTINGUISH, SoundSource.BLOCKS, 0.9f, 0.6f);
             }
         } else {
             be.overheatTicks = 0;
         }
 
         boolean isLit = be.burnTime > 0;
-        if (wasLit != isLit) {
+        if (state.getValue(CrucibleFurnaceBlock.LIT) != isLit) {
             level.setBlock(pos, state.setValue(CrucibleFurnaceBlock.LIT, isLit), Block.UPDATE_CLIENTS);
             BlockPos upperPos = pos.above();
             BlockState upperState = level.getBlockState(upperPos);
