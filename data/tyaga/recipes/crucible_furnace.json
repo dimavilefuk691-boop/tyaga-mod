@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "B B",
+    "BFB",
+    "BIB"
+  ],
+  "key": {
+    "B": { "item": "minecraft:bricks" },
+    "F": { "item": "minecraft:furnace" },
+    "I": { "item": "minecraft:iron_ingot" }
+  },
+  "result": {
+    "item": "tyaga:crucible_furnace",
+    "count": 1
+  }
+}

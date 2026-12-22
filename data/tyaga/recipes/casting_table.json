@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "PIP",
+    "P P"
+  ],
+  "key": {
+    "S": { "item": "minecraft:smooth_stone_slab" },
+    "P": { "tag": "minecraft:planks" },
+    "I": { "item": "minecraft:iron_ingot" }
+  },
+  "result": {
+    "item": "tyaga:casting_table",
+    "count": 1
+  }
+}

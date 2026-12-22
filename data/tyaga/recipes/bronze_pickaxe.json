@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "BBB", " S ", " S " ],
+  "key": { "B": { "item": "tyaga:bronze_ingot" }, "S": { "item": "minecraft:stick" } },
+  "result": { "item": "tyaga:bronze_pickaxe", "count": 1 }
+}
