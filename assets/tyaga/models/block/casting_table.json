@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "tyaga:block/casting_table_side",
+    "north": "tyaga:block/casting_table_side",
+    "south": "tyaga:block/casting_table_side",
+    "east": "tyaga:block/casting_table_side",
+    "west": "tyaga:block/casting_table_side",
+    "up": "tyaga:block/casting_table_top",
+    "down": "tyaga:block/casting_table_side"
+  }
+}

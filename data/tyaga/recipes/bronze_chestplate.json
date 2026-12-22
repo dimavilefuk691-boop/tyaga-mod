@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "B B",
+    "BBB",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "tyaga:bronze_ingot"
+    }
+  },
+  "result": {
+    "item": "tyaga:bronze_chestplate",
+    "count": 1
+  }
+}

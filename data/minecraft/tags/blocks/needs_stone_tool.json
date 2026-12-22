@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "tyaga:tin_ore",
+    "tyaga:deepslate_tin_ore",
+    "tyaga:casting_table"
+  ]
+}

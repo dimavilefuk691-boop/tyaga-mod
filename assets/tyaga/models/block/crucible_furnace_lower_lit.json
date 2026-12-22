@@ -1,0 +1,6 @@
+{
+  "parent": "tyaga:block/crucible_furnace_lower",
+  "textures": {
+    "front": "tyaga:block/firebox_lit"
+  }
+}

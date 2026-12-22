@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "B B",
+    "B B"
+  ],
+  "key": {
+    "B": {
+      "item": "tyaga:bronze_ingot"
+    }
+  },
+  "result": {
+    "item": "tyaga:bronze_boots",
+    "count": 1
+  }
+}
