@@ -25,7 +25,7 @@ public class ModBlocks {
             () -> new CrucibleFurnaceBlock(BlockBehaviour.Properties.of()
                     .mapColor(MapColor.TERRACOTTA_BROWN)
                     .strength(4.5f, 8.0f)
-                    .sound(SoundType.BRICKS)
+                    .sound(SoundType.STONE)
                     .requiresCorrectToolForDrops()
                     .lightLevel(state -> state.getValue(CrucibleFurnaceBlock.LIT) ? 13 : 0)
                     .noOcclusion()));
