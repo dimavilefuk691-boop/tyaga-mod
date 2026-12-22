@@ -75,7 +75,7 @@ public class BellowsBlock extends Block {
             }
         }
 
-        level.playSound(null, pos, SoundEvents.LEATHER_EQUIP, SoundSource.BLOCKS, 0.6f, 0.7f);
+        level.playSound(null, pos, SoundEvents.ARMOR_EQUIP_LEATHER, SoundSource.BLOCKS, 0.6f, 0.7f);
         return InteractionResult.CONSUME;
     }
 }
