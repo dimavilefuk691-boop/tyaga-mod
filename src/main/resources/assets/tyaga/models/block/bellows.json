@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "tyaga:block/bellows_side",
+    "north": "tyaga:block/bellows_front",
+    "south": "tyaga:block/bellows_side",
+    "east": "tyaga:block/bellows_side",
+    "west": "tyaga:block/bellows_side",
+    "up": "tyaga:block/bellows_top",
+    "down": "tyaga:block/bellows_top"
+  }
+}

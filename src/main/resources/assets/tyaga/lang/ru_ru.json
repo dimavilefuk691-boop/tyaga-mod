@@ -1,0 +1,17 @@
+{
+  "block.tyaga.crucible_furnace": "Тигельная печь",
+  "block.tyaga.bellows": "Кожаные меха",
+  "block.tyaga.casting_table": "Литейный стол",
+  "block.tyaga.tin_ore": "Оловянная руда",
+  "block.tyaga.deepslate_tin_ore": "Глубинносланцевая оловянная руда",
+  "item.tyaga.raw_tin": "Рудное олово",
+  "item.tyaga.tin_ingot": "Оловянный слиток",
+  "item.tyaga.bronze_ingot": "Бронзовый слиток",
+  "item.tyaga.bronze_plate": "Бронзовая пластина",
+  "item.tyaga.bronze_gear": "Бронзовая шестерня",
+  "item.tyaga.slag": "Шлак",
+  "item.tyaga.mold_ingot": "Форма для слитка",
+  "item.tyaga.mold_plate": "Форма для пластины",
+  "item.tyaga.mold_gear": "Форма для шестерни",
+  "itemGroup.tyaga": "Тяга"
+}

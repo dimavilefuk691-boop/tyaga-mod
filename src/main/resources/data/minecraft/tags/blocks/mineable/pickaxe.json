@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "tyaga:crucible_furnace",
+    "tyaga:casting_table",
+    "tyaga:tin_ore",
+    "tyaga:deepslate_tin_ore"
+  ]
+}

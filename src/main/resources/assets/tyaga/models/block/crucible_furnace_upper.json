@@ -1,0 +1,58 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "tyaga:block/brick_side",
+    "side": "tyaga:block/brick_strap",
+    "top": "tyaga:block/crucible_top",
+    "flue": "tyaga:block/flue_iron",
+    "damper": "tyaga:block/flue_damper"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#side" },
+        "east":  { "uv": [0, 0, 16, 16], "texture": "#side" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#side" },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#side" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#top" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#side" }
+      }
+    },
+    {
+      "from": [3, 16, 3],
+      "to": [13, 17, 13],
+      "faces": {
+        "north": { "uv": [3, 15, 13, 16], "texture": "#flue" },
+        "east":  { "uv": [3, 15, 13, 16], "texture": "#flue" },
+        "south": { "uv": [3, 15, 13, 16], "texture": "#flue" },
+        "west":  { "uv": [3, 15, 13, 16], "texture": "#flue" },
+        "up":    { "uv": [3, 3, 13, 13], "texture": "#top" }
+      }
+    },
+    {
+      "from": [11, 16, 11],
+      "to": [16, 24, 16],
+      "faces": {
+        "north": { "uv": [0, 0, 5, 8], "texture": "#damper" },
+        "east":  { "uv": [0, 0, 5, 8], "texture": "#damper" },
+        "south": { "uv": [0, 0, 5, 8], "texture": "#flue" },
+        "west":  { "uv": [0, 0, 5, 8], "texture": "#flue" },
+        "up":    { "uv": [0, 0, 5, 5], "texture": "#flue" }
+      }
+    },
+    {
+      "from": [15, 19, 13],
+      "to": [19, 20, 14],
+      "faces": {
+        "north": { "uv": [0, 0, 4, 1], "texture": "#damper" },
+        "east":  { "uv": [0, 0, 1, 1], "texture": "#damper" },
+        "south": { "uv": [0, 0, 4, 1], "texture": "#damper" },
+        "west":  { "uv": [0, 0, 1, 1], "texture": "#damper" },
+        "up":    { "uv": [0, 0, 4, 1], "texture": "#damper" },
+        "down":  { "uv": [0, 0, 4, 1], "texture": "#damper" }
+      }
+    }
+  ]
+}
